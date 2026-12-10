@@ -107,6 +107,10 @@ The project uses a static frontend deployment model.
 
 ---
 
+## Project Flowchart
+[![Architecture diagram of ayanpathan8/interactup-nexus](https://gitdiagram.com/ayanpathan8/interactup-nexus/diagram.png)](https://gitdiagram.com/ayanpathan8/interactup-nexus?utm_source=readme&utm_medium=picture)
+
+
 ## 🗂️ Project Structure
 
 ```text
@@ -211,3 +215,6 @@ Developed as an independent project for the InteractUp National Hackathon.
   <strong>InteractUp Nexus</strong><br>
   Think. Connect. Grow.
 </p>
+
+
+
