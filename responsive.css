@@ -1,0 +1,359 @@
+
+/* =========================================
+   INTERACTUP | RESPONSIVE DESIGN
+   ========================================= */
+
+@media (max-width: 1050px) {
+
+  .nav-menu {
+    gap: 18px;
+  }
+
+  .hero-grid {
+    gap: 20px;
+  }
+
+  .hero h1 {
+    font-size: 55px;
+  }
+
+  .audience-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-grid {
+    gap: 45px;
+  }
+
+}
+
+@media (max-width: 850px) {
+
+  .section {
+    padding: 80px 0;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-menu {
+    position: absolute;
+    top: 78px;
+    left: 0;
+    width: 100%;
+    padding: 22px 5%;
+    background: #0b1426;
+    border-bottom: 1px solid var(--border);
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: var(--transition);
+  }
+
+  .nav-menu.open {
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .nav-menu .nav-link {
+    font-size: 14px;
+  }
+
+  .nav-cta {
+    text-align: center;
+  }
+
+  .hero {
+    padding-top: 70px;
+    padding-bottom: 100px;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-content {
+    text-align: center;
+  }
+
+  .hero h1,
+  .hero-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-actions,
+  .hero-social-proof {
+    justify-content: center;
+  }
+
+  .hero-visual {
+    margin-top: 15px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-grid,
+  .opportunities-grid,
+  .community-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .about-visual {
+    max-width: 550px;
+    width: 100%;
+    margin: auto;
+  }
+
+  .initiative-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+@media (max-width: 550px) {
+
+  .container {
+    width: 90%;
+  }
+
+  .section {
+    padding: 65px 0;
+  }
+
+  .announcement-inner {
+    flex-wrap: wrap;
+    gap: 5px;
+    padding: 8px 0;
+    font-size: 10px;
+  }
+
+  .announcement a {
+    margin-left: 0;
+  }
+
+  .navbar {
+    height: 68px;
+  }
+
+  .nav-menu {
+    top: 68px;
+  }
+
+  .brand-name {
+    font-size: 19px;
+  }
+
+  .hero {
+    min-height: auto;
+    padding-top: 65px;
+    padding-bottom: 90px;
+  }
+
+  .hero h1 {
+    font-size: clamp(39px, 11vw, 52px);
+    letter-spacing: -2px;
+  }
+
+  .eyebrow {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .hero-description {
+    font-size: 13px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .hero-visual {
+    height: 320px;
+  }
+
+  .orbit-one {
+    width: 240px;
+    height: 240px;
+  }
+
+  .orbit-two {
+    width: 320px;
+    height: 320px;
+  }
+
+  .hero-center {
+    width: 175px;
+    height: 175px;
+  }
+
+  .hero-center-icon {
+    font-size: 29px;
+  }
+
+  .hero-center h3 {
+    font-size: 13px;
+  }
+
+  .floating-card {
+    padding: 9px;
+    gap: 7px;
+  }
+
+  .floating-card-top {
+    top: 20px;
+    right: -5px;
+  }
+
+  .floating-card-bottom {
+    bottom: 20px;
+    left: -5px;
+  }
+
+  .floating-card strong {
+    font-size: 10px;
+  }
+
+  .floating-card small {
+    font-size: 8px;
+  }
+
+  .floating-badge {
+    right: 0;
+    bottom: -5px;
+    font-size: 9px;
+  }
+
+  .scroll-indicator {
+    bottom: 25px;
+  }
+
+  .section-heading h2,
+  .about-content h2,
+  .opportunities-content h2,
+  .community-copy h2,
+  .contact-card h2 {
+    font-size: 31px;
+  }
+
+  .stats-grid {
+    gap: 10px;
+  }
+
+  .stat-card {
+    padding: 20px 10px;
+  }
+
+  .stat-card h3 {
+    font-size: 25px;
+  }
+
+  .stat-card p {
+    font-size: 10px;
+  }
+
+  .about-visual {
+    min-height: 310px;
+  }
+
+  .about-image-content h3 {
+    font-size: 23px;
+  }
+
+  .about-mini-card {
+    padding: 12px;
+  }
+
+  .about-points {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .audience-grid,
+  .initiative-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .audience-card p {
+    min-height: auto;
+  }
+
+  .filter-tabs {
+    gap: 7px;
+  }
+
+  .filter-btn {
+    padding: 8px 12px;
+    font-size: 9px;
+  }
+
+  .opportunity-list {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .opportunity-feature {
+    padding: 20px;
+  }
+
+  .community-inner {
+    padding: 30px 20px;
+  }
+
+  .community-orbit {
+    width: 190px;
+    height: 190px;
+  }
+
+  .community-core {
+    inset: 60px;
+    font-size: 23px;
+  }
+
+  .community-orbit span:nth-child(1) { left: 73px; }
+  .community-orbit span:nth-child(2) { top: 73px; }
+  .community-orbit span:nth-child(3) { left: 73px; }
+  .community-orbit span:nth-child(4) { top: 73px; }
+
+  .contact-card {
+    padding: 45px 18px;
+  }
+
+  .contact-actions {
+    flex-direction: column;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px 20px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+}
+
